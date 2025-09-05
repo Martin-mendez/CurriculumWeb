@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #444;
+        }
+
+        .perfil-img {
+            width: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+        }
+
+        .trabajos img {
+            width: 250px;
+            margin: 10px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .trabajos img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Portafolio</h1>
+        <p>Bienvenido a mi sitio personal</p>
+    </header>
+
+    <nav>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#trabajos">Trabajos</a>
+    </nav>
+
+    <section id="sobre-mi">
+        <h2>Sobre Mí</h2>
+        <img src="perfil.jpg" alt="Mi Foto" class="perfil-img">
+        <p>Soy una persona proactiva, organizada ,responsable y con facilidad de poder relacionarme con el cliente, 
+            siempre con inciativa para el trabajo que se me asigne de forma eficiente. 
+            Busco un puesto desafiante donde pueda continuar aprendiendo, creciendo en el ambito laboral y tambien crecer personalmente.</p>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades y Capacidades</h2>
+        <ul>
+            <li>Paquete office: Excel- Word- PowerPoint nivel medio</li>
+            <li>Desarrollo de videojuegos con Java/LibGDX</li>
+            <li>Nivel base en C++</li>
+            <li>Trabajo en equipo y liderazgo de proyectos</li>
+            <li>Servicio en computadoras </li>
+            <li>Nivel base en Python</li>
+            <li>Nivel Java medio</li>
+        </ul>
+    </section>
+
+    <section id="trabajos" class="trabajos">
+        <h2>Mis Trabajos</h2>
+        <p>Aquí algunos de mis proyectos más relevantes:</p>
+        <a href="https://github.com/Melacoton/Pong-Grupo-4" target="_blank">
+            <img src="proyecto1.png" alt="Proyecto 1">
+        </a>
+        <a href="https://github.com/micaelaL24/-proyecto-final-tp" target="_blank">
+            <img src="proyecto2.png" alt="Proyecto 2">
+        </a>
+        <a href="https://github.com/VICTburgos/Spotify">
+            <img src="proyecto3.png" alt="Proyecto 3">
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 - Tu Nombre | Contacto: <a href="mailto:tucorreo@example.com" style="color:white;">tucorreo@example.com</a></p>
+    </footer>
+
+</body>
+</html>
